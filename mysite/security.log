@@ -1,0 +1,6 @@
+Login failed: username=wer ip=127.0.0.1 time=2026-12-13T12:55:56.562012+00:00
+Login failed: username=werwer ip=127.0.0.1 time=2026-12-13T12:55:59.234687+00:00
+Login failed: username=werwer ip=127.0.0.1 time=2026-12-13T12:56:00.793926+00:00
+ALERT: Multiple login failures from ip=127.0.0.1, count=3
+Login failed: username=werwer ip=127.0.0.1 time=2026-12-13T12:56:02.073804+00:00
+ALERT: Multiple login failures from ip=127.0.0.1, count=4

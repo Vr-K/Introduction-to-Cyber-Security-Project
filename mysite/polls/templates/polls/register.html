@@ -1,0 +1,13 @@
+<!-- register.html -->
+
+<form method = "post">
+    {% csrf_token %}
+     {% if error %}
+        <p>{{ error }}</p>
+    {% endif %}
+    <input type= "text" name= "username" placeholder= "username" required>
+    <input type= "password" name= "password" placeholder= "password" required>
+    <button type= "submit" {% if locked_out %} disabled style="background:#ccc;color:#666;cursor:not-allowed;"{% endif %} >Register</button>
+</form>
+
+<a href="{% url 'polls:sql_login' %}">Login here</a></p>

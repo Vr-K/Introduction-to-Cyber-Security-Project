@@ -1,0 +1,10 @@
+<!-- login.html -->
+
+<form method= "post">
+    {% csrf_token %}
+    <input type= "text" name= "username" placeholder= "username" required>
+    <input type= "password" name= "password" placeholder= "password" required>
+    <button type= "submit" {% if locked_out %} disabled style="background:#ccc;color:#666;cursor:not-allowed;"{% endif %} >Submit</button>
+</form>
+
+<p>{{ error }}</p>

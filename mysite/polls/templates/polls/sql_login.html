@@ -1,0 +1,17 @@
+<!-- sql_login.html -->
+
+<h2>Login</h2>
+
+{% if error %}
+    <p>{{ error }}</p>
+{% endif %}
+
+<form method="get">
+    <label>Username:</label>
+    <input type="text" name="search" value="{{ search_query }}" required>
+    
+    <label>Password:</label>
+    <input type="password" name="password" required>
+
+    <button type="submit" {% if locked_out %} disabled style="background:#ccc;color:#666;cursor:not-allowed;"{% endif %} >Login</button>
+</form>
